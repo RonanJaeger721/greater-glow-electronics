@@ -58,14 +58,21 @@ export default function Home() {
 
       <section className="hero-simple" id="home">
         <div className="hero-copy-simple">
-          <p className="kicker">Lighting · Electrical · Solar · Hardware</p>
-          <h1>Everything you need<br />to make it <em>glow.</em></h1>
-          <p>Quality lighting, electrical supplies, solar solutions and hardware—all available from our Harare store at unbeatable prices.</p>
-          <div className="actions">
+          <p className="kicker hero-kicker">Lighting · Electrical · Solar · Hardware</p>
+          <h1 className="assembled-title" aria-label="Everything you need to make it glow">
+            <span style={{ "--word": 0 } as React.CSSProperties}>Everything</span>{" "}
+            <span style={{ "--word": 1 } as React.CSSProperties}>you</span>{" "}
+            <span style={{ "--word": 2 } as React.CSSProperties}>need</span><br />
+            <span style={{ "--word": 3 } as React.CSSProperties}>to</span>{" "}
+            <span style={{ "--word": 4 } as React.CSSProperties}>make</span>{" "}
+            <span className="glow-word" style={{ "--word": 5 } as React.CSSProperties}>it glow.</span>
+          </h1>
+          <p className="hero-support">Quality lighting, electrical supplies, solar solutions and hardware—all available from our Harare store at unbeatable prices.</p>
+          <div className="actions hero-actions-in">
             <a className="primary" href="https://wa.me/263775860943?text=Hello%20Greater%20Glow%2C%20I%27d%20like%20to%20make%20an%20enquiry." target="_blank" rel="noreferrer">Chat on WhatsApp <span>↗</span></a>
             <a className="secondary" href="#products">View products</a>
           </div>
-          <div className="hero-notes"><span>✓ Skilled team</span><span>✓ 2-year warranty</span><span>✓ Seamless orders</span></div>
+          <div className="hero-notes hero-actions-in"><span>✓ Skilled team</span><span>✓ 2-year warranty</span><span>✓ Seamless orders</span></div>
         </div>
         <div className="hero-visual">
           <div className="carousel-glow" />
