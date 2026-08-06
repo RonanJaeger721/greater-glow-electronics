@@ -42,6 +42,8 @@
     "worker",
     "drizzle",
     "examples",
-    "tests"
+    "tests",
+    "vite.config.ts",
+    "drizzle.config.ts"
   ]
 }
