@@ -24,3 +24,29 @@ footer { height:120px; padding:0 6vw; background:#11100f; color:#fff; display:fl
 @media(max-width:900px) { .hero-simple { grid-template-columns:1fr 1fr; gap:3vw; padding-left:5vw; padding-right:5vw; }.tile-grid { grid-template-columns:repeat(2,1fr); }.stock-guide { grid-template-columns:1fr; gap:55px; }.stock-intro { position:static; }.about { gap:5vw; }.contact { grid-template-columns:1fr; }.section-head { align-items:start; gap:30px; } }
 @media(max-width:680px) { .site-header { height:68px; padding:0 20px; }.site-header nav { display:none; position:absolute; top:68px; left:0; right:0; padding:28px 24px; flex-direction:column; background:var(--paper); border-bottom:1px solid var(--line); }.site-header nav.open { display:flex; }.header-call { display:none; }.menu { display:grid; gap:6px; padding:10px; }.menu span { width:23px; height:1px; background:var(--black); }.hero-simple { min-height:auto; padding:62px 24px 82px; grid-template-columns:1fr; background:radial-gradient(circle at 80% 75%,rgba(219,174,99,.3),transparent 28%),linear-gradient(160deg,#faf8f3 0 70%,#f0e2c7 70%); }.hero-copy-simple h1 { font-size:54px; }.hero-visual { height:370px; margin-top:32px; }.hero-image-main { inset:0; }.hero-logo-glass { left:-10px; top:18px; }.hero-logo-glass img { width:44px; height:44px; }.hero-badge { width:88px; height:88px; right:-9px; top:72px; }.carousel-dots { bottom:-22px; right:12px; }.actions { flex-direction:column; align-items:flex-start; gap:6px; }.hero-notes { gap:12px; margin-top:28px; }.products { padding:75px 18px; }.section-head { display:block; margin-bottom:35px; }.section-head>p { margin-top:22px; }.tile-grid { gap:10px; }.product-tile { min-height:270px; }.tile-image { height:175px; }.tile-copy { padding:13px; }.tile-copy h3 { font-size:20px; }.tile-copy p { font-size:9px; padding-right:20px; }.tile-arrow { width:25px; height:25px; right:11px; bottom:12px; }.stock-guide,.order-section { padding:75px 24px; }.stock-row { grid-template-columns:30px 1fr; padding:22px 0; }.stock-row b { display:none; }.stock-row h3 { font-size:26px; }.order-heading { display:block; }.order-heading .kicker { margin-bottom:22px; }.order-steps { grid-template-columns:1fr; }.order-steps article,.order-steps article+article { padding:30px 0; border-right:0; border-bottom:1px solid var(--line); }.service-strip { grid-template-columns:1fr 1fr; gap:25px 0; padding:25px; }.service-strip div:nth-child(2) { border-right:0; }.service-strip div:nth-child(3) { padding-left:0; }.about { padding:75px 24px; grid-template-columns:1fr; }.about-logo { max-width:260px; }.feature-row { grid-template-columns:1fr; gap:16px; }.contact { padding:75px 24px; }.contact-card { padding:26px; grid-template-columns:1fr; }.primary.dark { grid-column:auto; } footer { height:auto; padding:40px 24px; gap:28px; flex-direction:column; align-items:flex-start; } }
 @media(prefers-reduced-motion:reduce) { *,*:before,*:after { animation:none!important; transition:none!important; } [data-reveal] { opacity:1; transform:none; } }
+
+/* Readability pass */
+body { font-size:16px; }
+.hero-copy-simple h1 { font-size:clamp(52px,6.4vw,92px); line-height:.88; letter-spacing:-.05em; }
+.kicker { font-size:11px; letter-spacing:.11em; }
+.site-header nav { font-size:14px; }
+.header-call,.primary,.secondary { font-size:13px; }
+.logo small { font-size:10px; letter-spacing:.12em; }
+.hero-copy-simple>p:not(.kicker),.section-head>p,.stock-intro>p:not(.kicker),.about-copy>p:not(.kicker) { font-size:15px; line-height:1.75; }
+.hero-notes { font-size:12px; }
+.slide-caption>span,.slide-caption small,.hero-logo-glass span,.hero-badge span { font-size:11px; }
+.tile-copy p { font-size:12px; line-height:1.5; }
+.stock-intro>a,.stock-row p,.order-steps p,.feature-row span { font-size:13px; }
+.stock-row>span,.order-steps span { font-size:11px; }
+.stock-row b,.service-strip span { font-size:10px; }
+.contact-card div span { font-size:10px; }
+.contact-card p,.contact-card a { font-size:14px; }
+footer p,footer>a { font-size:11px; }
+
+@media(max-width:680px) {
+  body { font-size:15px; }
+  .hero-copy-simple h1 { font-size:48px; line-height:.9; }
+  .hero-copy-simple>p:not(.kicker),.section-head>p,.stock-intro>p:not(.kicker),.about-copy>p:not(.kicker) { font-size:14px; }
+  .tile-copy p { font-size:11px; }
+  .site-header nav { font-size:15px; }
+}
